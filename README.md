@@ -34,6 +34,18 @@ python ./code/test_2d.py --dataset_name ACDC --model acnet2d_v3 --exp DACNet --l
 Our code is origin from [UAMT](https://github.com/yulequan/UA-MT), [SASSNet](https://github.com/kleinzcy/SASSnet), [DTC](https://github.com/HiLab-git/DTC), and [MC-Net+](https://github.com/ycwu1997/MC-Net),and [CC-Net+](https://github.com/Cuthbert-Huang/CC-Net) Thanks to these authors for their excellent work.
 
 
+## Method Overview
+
+![DACNet architecture](assets/architecture.png)
+
+*Overview of DACNet: crop-stitch augmentation for labeled data, diffusion reconstruction with Laplacian-pyramid fusion for unlabeled data, and a shared-encoder multi-decoder network guided by spatial and channel dual attention.*
+
+## Results
+
+![Qualitative comparison on LA](assets/results.png)
+
+*Qualitative comparison on the left atrium (LA) dataset with 20% (top) and 10% (bottom) labeled data. DACNet produces segmentations closest to the ground truth (GT), reaching 91.72% Dice with 20% labeled data.*
+
 ## Paper
 
 [Data Augmentation Strategies for Semi-Supervised Medical Image Segmentation](https://www.sciencedirect.com/science/article/pii/S0031320324008677), *Pattern Recognition*, 2025.
