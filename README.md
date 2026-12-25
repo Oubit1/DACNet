@@ -32,3 +32,21 @@ python ./code/test_2d.py --dataset_name ACDC --model acnet2d_v3 --exp DACNet --l
 
 ## Acknowledgements
 Our code is origin from [UAMT](https://github.com/yulequan/UA-MT), [SASSNet](https://github.com/kleinzcy/SASSnet), [DTC](https://github.com/HiLab-git/DTC), and [MC-Net+](https://github.com/ycwu1997/MC-Net),and [CC-Net+](https://github.com/Cuthbert-Huang/CC-Net) Thanks to these authors for their excellent work.
+
+
+## Paper
+
+[Data Augmentation Strategies for Semi-Supervised Medical Image Segmentation](https://www.sciencedirect.com/science/article/pii/S0031320324008677), *Pattern Recognition*, 2025.
+
+## Citation
+
+```bibtex
+@article{wang2025data,
+  title={Data augmentation strategies for semi-supervised medical image segmentation},
+  author={Wang, Jiahui and Ruan, Dongshen and Li, Yang and Wang, Zefeng and Wu, Yongquan and Tan, Tao and Yang, Guan and Jiang, Mingfeng},
+  journal={Pattern Recognition},
+  volume={159},
+  pages={111116},
+  year={2025}
+}
+```
